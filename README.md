@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg"
      width="100%"
-     alt="Anshika - Turning Ideas Into Intelligent Products">
+     alt="Anshika — Building Intelligent Systems & Data-Driven Products">
 
 </div>
 
