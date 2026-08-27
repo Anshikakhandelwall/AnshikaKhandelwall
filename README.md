@@ -9,207 +9,170 @@
 <br>
 
 
-<!-- =========================================================
-     INTRO
-     ========================================================= -->
-
-<div align="center">
 
 ### AI • MACHINE LEARNING • DATA • BUILDING
 
-I build systems that turn **data, models and ideas into useful products.**
-
-</div>
+I build systems that turn data, models and ideas into useful products.
 
 <br>
 
+[GitHub](https://github.com/AnshikaKhandelwall) · [LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL)
+
+</div>
+
 ---
 
-## `01` — What I'm Building
+## 01 — What I'm Building
 
 I'm interested in the space where **Artificial Intelligence meets real-world problems**.
 
+I enjoy taking an idea from *"what if..."* to something people can actually interact with — researching the problem, working with data, experimenting with models, and turning the result into a working system.
+
 My work usually sits somewhere between:
 
-```text
-Data
-  ↓
-Understanding
-  ↓
-Machine Learning
-  ↓
-Experimentation
-  ↓
-Product
+**Data → Understanding → Machine Learning → Experimentation → Product**
 
+I'm particularly interested in:
 
+- Machine Learning & Explainable AI
+- Data Analytics & intelligent decision systems
+- AI-powered applications
+- Research-driven ML approaches
+- Turning technical ideas into practical products
 
 ---
 
-## `02` — Selected Work
+## 02 — Selected Work
 
 <div align="center">
 
 ### PROJECTS THAT STARTED AS IDEAS
 
-and turned into working systems.
+*and turned into working systems.*
 
 </div>
 
 <br>
 
-<table>
-<tr>
-
-<td width="33%" valign="top">
-
 ### 🛡️ MediGuard
 
-**Medicine Safety & Drug Interaction Assistant**
+**Smart Medicine Safety & Drug Interaction Assistant**
 
-A smart medicine-safety platform that checks potential drug interactions and considers user-specific medication safety information.
+A medicine-safety platform designed to help users identify potential drug interactions while considering their existing medicines, allergies and health information.
 
-**Built with**
+**Focus**
 
-`Django`  
-`React`  
-`PostgreSQL`  
-`Supabase`  
-`RxNorm`  
-`REST APIs`
+Drug interaction detection · Medicine normalization · API integration · User profiles · Database design · Authentication
 
-<br>
+**Stack**
 
-`→ Healthcare · AI · APIs`
+`Django` `React` `PostgreSQL` `Supabase` `RxNorm` `REST APIs`
 
-</td>
+[View Repository →](YOUR_MEDIGUARD_REPO_URL)
 
-<td width="33%" valign="top">
+---
 
 ### ❤️ CardioXAI
 
 **Explainable Heart Disease Prediction**
 
-An ML system exploring cardiovascular risk prediction using clinical and lifestyle data, with a focus on making model decisions more interpretable.
+A machine learning project focused on cardiovascular risk prediction using clinical and lifestyle data, with an emphasis on understanding *why* a model reaches a prediction.
 
-**Built with**
+**Focus**
 
-`Python`  
-`Pandas`  
-`NumPy`  
-`Scikit-learn`  
-`Matplotlib`  
-`Explainable AI`
+Data preprocessing · Exploratory analysis · Feature engineering · Classification · Model evaluation · Explainable AI
 
-<br>
+**Stack**
 
-`→ ML · Data · XAI`
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn`
 
-</td>
+[View Repository →](YOUR_CARDIOXAI_REPO_URL)
 
-<td width="33%" valign="top">
+---
 
 ### 🧭 SkillBridge AI
 
-**Career Intelligence Platform**
+**AI-powered Career Intelligence Platform**
 
-An AI-powered career platform designed around a continuously evolving **Career Twin**, connecting skills, goals, assessments and personalized learning paths.
+A career intelligence platform built around the idea of a continuously evolving **Career Twin** — connecting skills, career goals, assessments and personalized learning paths.
 
-**Built with**
+**Focus**
 
-`Next.js`  
-`React`  
-`TypeScript`  
-`Tailwind CSS`  
-`Supabase`  
-`AI`
+Career intelligence · Skill modeling · Personalized roadmaps · Product architecture · Database design
 
-<br>
+**Stack**
 
-`→ AI · Career · Product`
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `AI`
 
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-**More experiments → more ideas → more things to build.**
-
-</div>
-
-
+[View Repository →](YOUR_SKILLBRIDGE_REPO_URL)
 
 ---
 
-## `03` — Currently Exploring
-
 <div align="center">
 
-### THE THINGS I'M CURIOUS ABOUT RIGHT NOW
+**More experiments are on the way.**
+
+`ideas → experiments → projects`
 
 </div>
-
-<br>
-
-```text
-┌─────────────────────────────────────────────────────────────────┐
-│                                                                 │
-│  01 / MACHINE LEARNING                                         │
-│                                                                 │
-│  model evaluation · feature engineering · XAI                  │
-│  understanding why a model makes a decision                    │
-│                                                                 │
-├─────────────────────────────────────────────────────────────────┤
-│                                                                 │
-│  02 / DATA                                                      │
-│                                                                 │
-│  exploration · visualization · patterns · insights              │
-│  turning raw data into something that makes sense              │
-│                                                                 │
-├─────────────────────────────────────────────────────────────────┤
-│                                                                 │
-│  03 / INTELLIGENT SYSTEMS                                      │
-│                                                                 │
-│  AI-powered applications · recommendation systems              │
-│  connecting models with real-world products                    │
-│                                                                 │
-├─────────────────────────────────────────────────────────────────┤
-│                                                                 │
-│  04 / RESEARCH                                                  │
-│                                                                 │
-│  neuromorphic computing · spiking neural networks               │
-│  experimenting beyond conventional neural networks             │
-│                                                                 │
-└─────────────────────────────────────────────────────────────────┘
-
-
-
-ech Stack
-<div align="center">
-
-LANGUAGES
-Python · JavaScript · TypeScript · Java · SQL
-AI / DATA
-Pandas · NumPy · Scikit-learn · PyTorch
-Matplotlib · Seaborn · Data Analytics · Explainable AI
-DEVELOPMENT
-React · Next.js · Django · Tailwind CSS · REST APIs
-DATABASES
-PostgreSQL · Supabase · MongoDB · MySQL
-TOOLS
-Git · GitHub · VS Code · Jupyter · Google Colab
-</div>
-```
-
-
 
 ---
 
-## `05` — Beyond Code
+## 03 — Currently Exploring
+
+### MACHINE LEARNING
+
+Model evaluation · Feature engineering · Explainable AI
+
+Understanding not just whether a model works, but **why it works and why it makes a particular decision**.
+
+### DATA
+
+Exploration · Visualization · Patterns · Insights
+
+Working with data to find patterns, understand relationships and turn raw information into something meaningful.
+
+### INTELLIGENT SYSTEMS
+
+AI-powered applications · Recommendation systems · Decision-support systems
+
+Exploring how machine learning models can become part of **useful, interactive products**.
+
+### RESEARCH
+
+Neuromorphic computing · Spiking neural networks · Hybrid learning
+
+Curious about approaches that move beyond conventional neural network architectures.
+
+---
+
+## 04 — Tech Stack
+
+<div align="center">
+
+### AI / DATA
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `PyTorch`  
+`Matplotlib` `Seaborn` `Data Analytics` `Explainable AI`
+
+### DEVELOPMENT
+
+`React` `Next.js` `TypeScript` `JavaScript`  
+`Django` `Tailwind CSS` `REST APIs`
+
+### DATABASES
+
+`PostgreSQL` `Supabase` `MongoDB` `MySQL`
+
+### TOOLS
+
+`Git` `GitHub` `VS Code` `Jupyter` `Google Colab`
+
+</div>
+
+---
+
+## 05 — Beyond Code
 
 <div align="center">
 
@@ -218,81 +181,37 @@ Git · GitHub · VS Code · Jupyter · Google Colab
 
 </div>
 
-<br>
-
 Technology is only one part of what I enjoy.
 
-I also spend time exploring **visual design, creative direction and digital experiences** — from interfaces and social creatives to posters, templates and visual concepts.
+I also explore **visual design, creative direction and digital experiences** — from interfaces and social creatives to posters, templates and visual concepts.
 
-That naturally influences how I build software:
+That naturally influences how I approach software:
 
-```text
-        IDEA
-          │
-          ▼
-       DESIGN
-          │
-          ▼
-        DATA
-          │
-          ▼
-   INTELLIGENCE
-          │
-          ▼
-       PRODUCT
+**IDEA → DESIGN → DATA → INTELLIGENCE → PRODUCT**
 
+I care about both sides:
 
+**How it works.**  
+**How it feels.**
 
-╭──────────────────────────────────────────────────────────╮
-│                                                          │
-│   UI / UX             VISUAL DESIGN        CREATIVE      │
-│                                                          │
-│   interfaces          posters              concepts      │
-│   interactions        social creatives     storytelling  │
-│   experiences         templates            experiments   │
-│                                                          │
-╰──────────────────────────────────────────────────────────╯
-
-
-
-Then immediately after that, add:
-
-```md id="7p2q4m"
 ---
 
-## `06` — How I Build
+## 06 — How I Build
 
 I usually start with a simple question:
 
 > **Can this idea become something useful?**
 
-From there, I like to work through a cycle:
+Then I work through a cycle:
 
-```text
-        ┌──────────────┐
-        │    IDEA      │
-        └──────┬───────┘
-               ↓
-        ┌──────────────┐
-        │   EXPLORE    │
-        └──────┬───────┘
-               ↓
-        ┌──────────────┐
-        │ EXPERIMENT   │
-        └──────┬───────┘
-               ↓
-        ┌──────────────┐
-        │    BUILD     │
-        └──────┬───────┘
-               ↓
-        ┌──────────────┐
-        │   ITERATE    │
-        └──────┬───────┘
-               │
-               └──────────────→ ↻
+**IDEA → EXPLORE → EXPERIMENT → BUILD → ITERATE**
 
+I enjoy the process as much as the final product — breaking down problems, testing different approaches, learning from what doesn't work, and improving the system one iteration at a time.
 
-GitHub Activity
+---
+
+## 07 — GitHub Activity
+
 <div align="center">
 
 <img
@@ -300,51 +219,39 @@ GitHub Activity
   height="165"
   alt="Anshika's GitHub statistics"
 />
+
 <img
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnshikaKhandelwall&layout=compact&hide_border=true&bg_color=00000000&title_color=6FA8FF&text_color=8B98AA"
   height="165"
   alt="Anshika's most used languages"
 />
-</div>
-```
 
+</div>
 
 ---
 
-## `08` — Let's Connect
+## 08 — Let's Connect
 
 <div align="center">
 
 ### HAVE AN IDEA WORTH BUILDING?
 
-I'm always interested in interesting problems, ambitious ideas,
-collaborations, and conversations around **AI, data and technology**.
+I'm always interested in interesting problems, ambitious ideas, collaborations, and conversations around **AI, data and technology**.
 
 <br>
 
-<a href="https://github.com/AnshikaKhandelwall">
-  <img src="https://img.shields.io/badge/GitHub-070B12?style=for-the-badge&logo=github&logoColor=6FA8FF" />
-</a>
-&nbsp;
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-070B12?style=for-the-badge&logo=linkedin&logoColor=6FA8FF" />
-</a>
-&nbsp;
-<a href="YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/Portfolio-070B12?style=for-the-badge&logo=vercel&logoColor=6FA8FF" />
-</a>
+[GitHub](https://github.com/AnshikaKhandelwall) · [LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL)
 
 <br><br>
 
 **Let's build something meaningful.**
 
-</div>
+<br>
+
+`BUILD` · `LEARN` · `EXPERIMENT` · `REPEAT`
 
 <br>
 
----
+<sub>Designed & built by Anshika</sub>
 
-<div align="center">
-
-```text
-BUILD  ·  LEARN  ·  EXPERIMENT  ·  REPEAT
+</div>
