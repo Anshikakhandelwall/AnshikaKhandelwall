@@ -32,7 +32,7 @@
 
 <div align="center">
 
-## `01` — WHAT I BUILD
+##  — WHAT I BUILD
 
 <br>
 
@@ -106,7 +106,7 @@
 
 <div align="center">
 
-## `02` — PROJECTS
+##  — PROJECTS
 
 ### IDEAS → EXPERIMENTS → WORKING SYSTEMS
 
@@ -261,7 +261,7 @@ Career growth is not a single destination — it constantly changes.
 
 <div align="center">
 
-## `03` — CURRENTLY EXPLORING
+##  — CURRENTLY EXPLORING
 
 ### AI • DATA • INTELLIGENT SYSTEMS • RESEARCH
 
@@ -338,7 +338,7 @@ Career growth is not a single destination — it constantly changes.
 
 <div align="center">
 
-## `04` — STACK
+##  — STACK
 
 ### THE TOOLBOX
 
@@ -495,7 +495,7 @@ Career growth is not a single destination — it constantly changes.
 
 <div align="center">
 
-## `06` — HOW I BUILD
+##  — HOW I BUILD
 
 ### FROM QUESTION → SYSTEM
 
@@ -597,46 +597,10 @@ Career growth is not a single destination — it constantly changes.
 
 ---
 
-<div align="center">
-
-## `07` — GITHUB ACTIVITY
-
-### BUILDING IN PUBLIC
-
-<br>
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=AnshikaKhandelwall&show_icons=true&hide_border=true&bg_color=00000000&title_color=6FA8FF&text_color=8B98AA&icon_color=6FA8FF"
-  height="165"
-  alt="Anshika's GitHub statistics"
-/>
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnshikaKhandelwall&layout=compact&hide_border=true&bg_color=00000000&title_color=6FA8FF&text_color=8B98AA"
-  height="165"
-  alt="Anshika's most used languages"
-/>
-
-<br><br>
-
-<img
-  src="https://github-readme-streak-stats.herokuapp.com/?user=AnshikaKhandelwall&hide_border=true&background=00000000&ring=6FA8FF&fire=6FA8FF&currStreakLabel=6FA8FF&sideLabels=8B98AA&dates=8B98AA"
-  width="70%"
-  alt="Anshika's GitHub streak"
-/>
-
-</div>
-
----
-
-
-
-
----
 
 <div align="center">
 
-## `08` — LET'S CONNECT
+##  — LET'S CONNECT
 
 <br>
 
